@@ -70,3 +70,15 @@ Memory illusion:
   - Memory is byproduct of the providing entire conversation every time
   - ChatGPT uses same trick
   - We have to pay extra each time for all the conversation so far.
+
+Context window
+- Its max number of tokens a model can consider while generating next token
+- It includes original input prompt, subsequent conversation, the latest input prompt and almost all the output prompt.
+- It governs how much model remembers and quality of output
+- Currently models like Gemini can support 1million tokens which is max
+
+Costs
+- For tools like ChatGPT subscription model is offered where rate limiting is applied on exhausting the tokens
+- For API calls the cost is charged per API call
+- In case of reasoning models the background reasoning the models does is also included in cost as it involves use of compute in backend
+- Cost is based on number of input tokens and number of output tokens.
