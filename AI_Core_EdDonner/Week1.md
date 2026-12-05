@@ -52,3 +52,13 @@ Parameters:
  - Number of parameters directly correlates to the size of training data and capability of the model
  - But #parameters is just one part which is in model training stage. Another part is to train the model to answer the questions with relevant details(context) which is equally important which makes the model usable for real world use cases. The second type is also called in INFERENCE TIME SCALING and first type is called as TRAINING TIME SCALING.
  - Models started with approx. hundred million parameters to couple of trillion parameters as of now for some frontier models.
+
+Tokens:
+  - Early NNs were trained on characters. Small vocab but expects too much from network in terms of prediction
+  - Then NNs were trained on words. Enormous vocab with rare words omitted
+  - Real breakthrough was to work with TOKENS which are chunks of words. So vocab is manageable. Elegantly handles word stems.
+  - Space is part of the token telling start of new word
+  - Less common words broken in to multiple tokens.
+  - 1 token is approx. 4 characters
+  - 1 token is approx. 0.75 words
+  - Token count is high for code and scientific terms.
