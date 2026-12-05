@@ -62,3 +62,11 @@ Tokens:
   - 1 token is approx. 4 characters
   - 1 token is approx. 0.75 words
   - Token count is high for code and scientific terms.
+
+Memory illusion:
+  - Every call to an LLM is stateless
+  - We pass the entire conversation so far in the input prompt, every time.
+  - This gives illusion that the LLM has memory - it apparently keeps the context of the conversation
+  - Memory is byproduct of the providing entire conversation every time
+  - ChatGPT uses same trick
+  - We have to pay extra each time for all the conversation so far.
