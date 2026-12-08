@@ -82,3 +82,7 @@ Costs
 - For API calls the cost is charged per API call
 - In case of reasoning models the background reasoning the models does is also included in cost as it involves use of compute in backend
 - Cost is based on number of input tokens and number of output tokens.
+
+Inference improvement
+- Model response con improve either by using larger model or using smaller model with higher reasoning efforts.
+  
