@@ -85,4 +85,19 @@ Costs
 
 Inference improvement
 - Model response con improve either by using larger model or using smaller model with higher reasoning efforts.
-  
+
+Huggingface
+  - Its like repo for open source models and datasets
+  - Spaces: apps hosting
+  - It has 2 parts 1) Huggingface website/platform 2) Huggingface libraries/software
+ 
+Huggingface Libraries
+  - Get to play with actual transformer backend code and change the parameters which is not possible with ollama
+  - Uses python libraries like pytorch in google collab 
+  - Ollama has packaged and optimized model built to run on your machine and made accessible to OpenAI API
+  - Hub - used to connect to hub
+  - datasets - used to get datasets
+  - transformers - used to tweak transformes
+  - peft - used for fine tuning
+  - trl - transformers reinforcement library
+  - accelerate - distributed training for models.
