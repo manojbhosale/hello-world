@@ -101,3 +101,9 @@ Huggingface Libraries
   - peft - used for fine tuning
   - trl - transformers reinforcement library
   - accelerate - distributed training for models.
+
+Google collab
+- Its jupyter like environment with real GPU/CPU available for training the models in cloud
+- Can collaborate with others
+- Integrate with other Google services
+- T4 google GPU 15GB RAM available at low cost or free
